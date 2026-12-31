@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/daviwll">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full-Stack+%40+Edge+Academy;Kotlin+%7C+Java+%7C+C%23+%7C+Python;Estudando+Ciberseguran%C3%A7a+e+Rob%C3%B3tica;Estudando+para+a+Maratona+SBC+(ICPC)" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=E63946&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full-Stack;Kotlin+%7C+Java+%7C+C%23+%7C+Python;Estudando+Ciberseguran%C3%A7a+e+Rob%C3%B3tica;Estudando+para+a+Maratona+SBC+(ICPC)" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -18,9 +18,9 @@
 
 ### Sobre mim
 
-Estudante de **Ciência da Computação na UFAL** e **Desenvolvedor Full-Stack** (bolsista) no Centro de Inovação Edge (Programa Edge Academy), onde trabalho com Kotlin. Antes, atuei em um projeto de IA para atendimento ao cliente.
+Estudante de **Ciência da Computação na UFAL** e **Desenvolvedor Full-Stack**.
 
-Tenho muito interesse em **Cibersegurança** (Red Team e Pentest) e em **Robótica**, áreas que venho estudando. Também estudo programação competitiva para a Maratona SBC de Programação (ICPC).
+Tenho muito interesse em **Cibersegurança** (Red Team e Pentest) e em **Robótica**, áreas que venho estudando. Também estudo programação competitiva.
 
 ```yaml
 agora:      [desenvolvimento full-stack, Kotlin, backend]
